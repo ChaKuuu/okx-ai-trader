@@ -1,0 +1,15 @@
+services:
+  ai-trader:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./trades.csv:/app/trades.csv
+      - ./position.json:/app/position.json
+      - ./logs:/app/logs
+    environment:
+      - NODE_ENV=production
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

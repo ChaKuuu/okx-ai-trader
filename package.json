@@ -1,0 +1,21 @@
+{
+  "name": "okx-grid-bot",
+  "version": "1.0.0",
+  "description": "OKX spot grid trading bot",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "dry": "node bot.js --dry",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "socks-proxy-agent": "^10.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.6"
+  }
+}
